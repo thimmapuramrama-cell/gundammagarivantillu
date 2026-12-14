@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gundamma Gari Vantillu - Order Now</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+:root{--primary:#8B1E1E;--gold:#FFC727;--green:#1A4D2E;--light:#FFF8E8;}
+body{background:var(--light); font-family: 'Segoe UI', sans-serif; scroll-behavior:smooth;}
+.navbar{background:var(--primary)!important; box-shadow:0 4px 15px rgba(0,0,0,.2);}
+.navbar-brand{font-weight:900; color:var(--gold)!important; font-size:26px;}
+.nav-link{color:#fff!important; font-weight:600;}
+.carousel-item img{height:550px; object-fit:cover; filter:brightness(0.7);}
+.carousel-caption{background:rgba(0,0,0,.4); border-radius:20px; padding:20px;}
+.btn-gold{background:var(--gold); color:var(--primary); font-weight:800; border-radius:30px; padding:10px 28px;}
+.btn-gold:hover{background:#fff; transform:scale(1.05);}
+.menu-card{border:none; border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,.1); transition:.3s; background:#fff;}
+.menu-card:hover{transform:translateY(-8px);}
+.price{color:var(--primary); font-weight:800; font-size:20px;}
+.cart-badge{position:absolute; top:-8px; right:-8px; background:var(--gold); color:var(--primary); border-radius:50%; width:22px; height:22px; font-size:12px; display:flex; align-items:center; justify-content:center; font-weight:800;}
+.order-counter{background:linear-gradient(45deg,var(--primary),var(--green)); color:#fff; border-radius:15px; padding:20px;}
+:root{--primary:#8B1E1E;--gold:#FFC727;--green:#1A4D2E;--light:#FFF8E8;}
+body{background:var(--light); font-family: 'Segoe UI', sans-serif; scroll-behavior:smooth;}
+.navbar{background:var(--primary)!important; box-shadow:0 4px 15px rgba(0,0,0,.2);}
+.navbar-brand{font-weight:900; color:var(--gold)!important; font-size:26px;}
+.nav-link{color:#fff!important; font-weight:600;}
+.carousel-item img{height:550px; object-fit:cover; filter:brightness(0.7);}
+.carousel-caption{background:rgba(0,0,0,.4); border-radius:20px; padding:20px;}
+.btn-gold{background:var(--gold); color:var(--primary); font-weight:800; border-radius:30px; padding:10px 28px;}
+.btn-gold:hover{background:#fff; transform:scale(1.05);}
+.menu-card{border:none; border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,.1); transition:.3s; background:#fff;}
+.menu-card:hover{transform:translateY(-8px);}
+.price{color:var(--primary); font-weight:800; font-size:20px;}
+.cart-badge{position:absolute; top:-8px; right:-8px; background:var(--gold); color:var(--primary); border-radius:50%; width:22px; height:22px; font-size:12px; display:flex; align-items:center; justify-content:center; font-weight:800;}
+.order-counter{background:linear-gradient(45deg,var(--primary),var(--green)); color:#fff; border-radius:15px; padding:20px;}
+body{font-family:'Poppins',sans-serif;background:#fff;overflow-x:hidden}
+.navbar-custom{background: linear-gradient(90deg,#FFB200 0%, #FF8C00 100%); padding:12px 0; box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.navbar-brand img{height:55px; filter: drop-shadow(2px 2px 0 #000)}
+.nav-link{font-weight:700!important; color:#000!important; margin:0 8px; position:relative}
+.nav-link.active::after{content:''; position:absolute; bottom:-5px; left:0; width:100%; height:3px; background:#000; border-radius:10px}
+.ticker{background:#000;color:#FFC727; padding:8px 0; font-weight:700; font-size:13px; letter-spacing:1px; overflow:hidden; white-space:nowrap}
+.ticker span{margin:0 25px}
+.hero-title{font-size:48px; font-weight:800; color:#000; margin:30px 0; letter-spacing:-1px}
+@media(max-width:768px){ .hero-title{font-size:28px} }
+
+.review-section{
+  background: radial-gradient(circle at top left, #FFD86B 0%, #FFB200 30%, #FF8C00 100%);
+  padding:40px 0 80px;
+  min-height:100vh;
+}
+.review-card{
+  background:rgba(255,255,255,0.92);
+  backdrop-filter: blur(10px);
+  border-radius:18px;
+  padding:22px;
+  border:2px solid transparent;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: all .35s ease;
+  height:100%;
+  position:relative;
+  overflow:hidden;
+}
+.review-card::before{
+  content:''; position:absolute; top:0; left:0; width:100%; height:5px;
+  background: linear-gradient(90deg, var(--maroon), var(--orange));
+  opacity:0; transition:.3s;
+}
+.review-card:hover{
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+  border-color:#000;
+}
+.review-card:hover::before{opacity:1}
+.quote{font-size:40px; color:#000; opacity:.15; font-family:Georgia; line-height:0; margin:10px 0}
+.review-card p{font-size:14px; color:#333; line-height:1.6; font-weight:500; min-height:50px}
+.customer-type{font-weight:700; font-size:14px; color:#000}
+.stars{color:#FF8C00; font-size:13px}
+.btn-black{
+  background:#000; color:#FFC727; border-radius:30px; padding:10px 22px;
+  font-weight:700; font-size:14px; border:2px solid #000; transition:.3s;
+}
+.btn-black:hover{background:#fff; color:#000}
+.whatsapp-float{
+  position:fixed; width:60px; height:60px; bottom:22px; right:22px;
+  background:#25D366; border-radius:50%; display:flex; align-items:center;
+  justify-content:center; color:#fff; font-size:32px; z-index:9999;
+  box-shadow:0 8px 20px rgba(37,211,102,.5); animation: pulse 2s infinite;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.7)}70%{box-shadow:0 0 0 15px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.whatsapp-btn{cursor:pointer}
+</style>
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top">
+<div class="container">
+<a class="navbar-brand" href="#">🍛 Gundamma Gari Vantilu</a>
+<div class="d-flex align-items-center">
+<button class="btn btn-warning me-3 position-relative" data-bs-toggle="modal" data-bs-target="#cartModal">
+<i class="fa fa-shopping-cart"></i> Cart <span id="cartCount" class="cart-badge">0</span>
+</button>
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+</div>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="#orders">Order List (<span id="totalOrders">0</span>)</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gundamma Gari Vantillu</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<style>
+:root{--orange:#E68A2E; --orange2:#FF8C00; --black:#111; --gold:#FFC727;}
+body{font-family:'Poppins',sans-serif; background:#fff; overflow-x:hidden;}
+/* NAVBAR - screenshot orange gradient */
+.top-nav{background:linear-gradient(90deg,#F5A623,#E67E22); padding:10px 0;}
+.navbar-brand img{height:55px; background:#fff; padding:5px; border-radius:8px;}
+.nav-link{font-weight:700!important; color:#000!important; margin:0 8px; border-bottom:3px solid transparent;}
+.nav-link.active{border-bottom:3px solid #000;}
+/* SCROLL STRIP - nuv adigindi */
+.scroll-strip{background:var(--black); color:#fff; overflow:hidden; white-space:nowrap; padding:9px 0;}
+.scroll-track{display:inline-flex; animation:scroll-left 22s linear infinite;}
+.scroll-track span{margin-right:70px; font-weight:800; font-size:13px; letter-spacing:1.2px;}
+.scroll-track i{color:var(--gold); margin-right:6px;}
+@keyframes scroll-left{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.scroll-strip:hover .scroll-track{animation-play-state:paused}
+/* HERO SECTION like screenshot */
+.hero{padding:70px 0 40px; background:#FFFBF2;}
+.hero h1{font-size:58px; font-weight:900; line-height:1.1; color:#111;}
+.hero p{font-size:22px; font-weight:600; margin-top:20px; line-height:1.5;}
+.btn-black{background:#111; color:#fff; border-radius:12px; padding:14px 28px; font-weight:800; border:none; margin-right:12px;}
+.btn-black:hover{background:#333; color:#fff; transform:translateY(-2px);}
+.food-img-wrap{position:relative;}
+.food-img-wrap img{width:100%; height:520px; object-fit:cover; border-radius:30px 0 0 30px;}
+.rating-badge{position:absolute; bottom:20px; left:20px; background:#fff; padding:12px 20px; border-radius:15px; box-shadow:0 10px 30px rgba(0,0,0,.2); font-weight:800;}
+.menu-card{border:none; border-radius:20px; overflow:hidden; box-shadow:0 10px 25px rgba(0,0,0,.1); transition:.3s;}
+.menu-card:hover{transform:translateY(-8px);}
+.cart-badge{position:absolute; top:-8px; right:-8px; background:var(--gold); width:22px; height:22px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:900;}
+</style>
+</head>
+
+
+
+<!-- SCROLL STRIP -->
+<div class="scroll-strip">
+<div class="scroll-track" id="scrollTrack">
+<span><i class="fa-solid fa-diamond"></i> FLAT RS. 100 OFF ON APP ORDERS ABOVE RS. 300</span>
+<span><i class="fa-solid fa-diamond"></i> WE ARE NOW LIVE ON SWIGGY</span>
+<span><i class="fa-solid fa-diamond"></i> FLAT RS. 100 OFF ON WHATSAPP ORDERS ABOVE RS. 300</span>
+<span><i class="fa-solid fa-diamond"></i> FLAT RS. 100 OFF ON APP ORDERS ABOVE RS. 300</span>
+<span><i class="fa-solid fa-diamond"></i> WE ARE NOW LIVE ON SWIGGY</span>
+<span><i class="fa-solid fa-diamond"></i> FLAT RS. 100 OFF ON WHATSAPP ORDERS ABOVE RS. 300</span>
+</div>
+</div>
+
+
+<!-- CAROUSEL -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+<div class="carousel-inner" id="home">
+<div class="carousel-item active"><img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=1200" class="d-block w-100"><div class="carousel-caption"><h1>Amma Chethi Avakaya</h1><p>Traditional Andhra taste home delivery</p><a href="#menu" class="btn btn-gold">Order Now</a></div></div>
+<div class="carousel-item"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=1200" class="d-block w-100"><div class="carousel-caption"><h1>Gongura Mutton & Chicken</h1><p>Spicy & Authentic</p><a href="#menu" class="btn btn-gold">Order Now</a></div></div>
+<div class="carousel-item"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=1200" class="d-block w-100"><div class="carousel-caption"><h1>Pulihora & Garelu</h1><p>Festival Special Combos</p><a href="#menu" class="btn btn-gold">Order Now</a></div></div>
+</div>
+<button class="carousel-control-prev" data-bs-target="#mainCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+<button class="carousel-control-next" data-bs-target="#mainCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+</div>
+
+
+
+<!-- MENU -->
+<section class="py-5 bg-light" id="menu">
+<div class="container">
+<h2 class="text-center fw-bold">Our Menu</h2>
+<div class="row g-4 mt-2" id="menuContainer"></div>
+</div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<!-- ORDER COUNTER SECTION -->
+<div class="container my-4" id="orders">
+<div class="order-counter d-flex justify-content-between align-items-center">
+<div><h4 class="m-0"><i class="fa fa-fire"></i> Ippati varaku <span id="orderCountDisplay">0</span> orders vachayi!</h4><small>Live count - dynamic ga perugutundi</small></div>
+<button class="btn btn-gold" data-bs-toggle="modal" data-bs-target="#orderListModal">Order List Chudandi</button>
+</div>
+</div>
+
+<!-- MENU SECTION -->
+<section class="py-5" id="menu">
+<div class="container">
+<h2 class="text-center fw-bold" style="color:var(--primary)">Mana Ruchi Aina Vantalu</h2>
+<p class="text-center mb-4">Add to cart chesi direct WhatsApp lo order pampandi</p>
+<div class="row g-4" id="menuContainer"></div>
+</div>
+</section>
+
+<!-- CART MODAL -->
+<div class="modal fade" id="cartModal" tabindex="-1">
+<div class="modal-dialog">
+<div class="modal-content" style="border-radius:20px;">
+<div class="modal-header" style="background:var(--primary); color:white;"><h5>Me Cart</h5><button class="btn-close bg-white" data-bs-dismiss="modal"></button></div>
+<div class="modal-body" id="cartItems">Cart empty</div>
+<div class="modal-footer"><h5 class="me-auto">Total: ₹<span id="cartTotal">0</span></h5><button class="btn btn-gold" data-bs-toggle="modal" data-bs-target="#checkoutModal">Checkout</button></div>
+</div>
+</div>
+</div>
+
+<!-- CHECKOUT FORM -->
+<div class="modal fade" id="checkoutModal" tabindex="-1">
+<div class="modal-dialog">
+<div class="modal-content" style="border-radius:20px;">
+<div class="modal-header bg-success text-white"><h5>Order Details</h5><button class="btn-close bg-white" data-bs-dismiss="modal"></button></div>
+<div class="modal-body">
+<form id="orderForm">
+<input class="form-control mb-2" id="cName" placeholder="Me Peru" required>
+<input class="form-control mb-2" id="cPhone" placeholder="Phone Number" required>
+<input class="form-control mb-2" id="cEmail" type="email" placeholder="Email ID (bill kosam)" required>
+<textarea class="form-control mb-2" id="cAddress" placeholder="Full Address" required></textarea>
+<button type="submit" class="btn btn-gold w-100">WhatsApp & Email Lo Order Pampandi <i class="fab fa-whatsapp"></i></button>
+</form>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ORDER LIST MODAL -->
+<div class="modal fade" id="orderListModal" tabindex="-1">
+<div class="modal-dialog modal-lg">
+<div class="modal-content" style="border-radius:20px;">
+<div class="modal-header"><h5>Anni Orders List (<span id="listCount">0</span>)</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+<div class="modal-body" id="orderListBody"></div>
+</div>
+</div>
+</div>
+
+
+<!-- REVIEWS -->
+<section class="review-section">
+<div class="container">
+  <div class="d-flex justify-content-between align-items-center flex-wrap">
+    <h1 class="hero-title">What Our Customers Say</h1>
+    <button class="btn-black">View All Customer Say <i class="fa-solid fa-arrow-right ms-1"></i></button>
+  </div>
+
+  <div class="row g-4 mt-2">
+    <!-- Card 1 -->
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"Best Pulao in the whole Kukatpally and KPHB area."</p></div></div>
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"Gongura Chicken is the best I have ever tasted. It is so unique and makes us want to keep eating it."</p></div></div>
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"Crab Iguru is extraordinary."</p></div></div>
+
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"Kalya (Katta) is the best."</p></div></div>
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"One of my friends asked me to get Chicken Pickle from GGV. Now I see why they referred me here."</p></div></div>
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"The taste of Poornalu is so unique. It is very different from homemade taste."</p></div></div>
+
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"My husband has stopped eating at home after I was..."</p><button class="btn btn-sm btn-dark mt-2 whatsapp-btn" onclick="orderWhatsApp('Customer Review Enquiry')">Order Same Taste <i class="fab fa-whatsapp ms-1"></i></button></div></div>
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"No other nearby restaurant can beat you on taste."</p><button class="btn btn-sm btn-dark mt-2 whatsapp-btn" onclick="orderWhatsApp('Best Taste Order')">Order Now <i class="fab fa-whatsapp ms-1"></i></button></div></div>
+    <div class="col-md-4"><div class="review-card"><div class="d-flex justify-content-between"><span class="customer-type">Walk-in Customer</span><span class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span></div><div class="quote">“</div><p>"Sambar is so special. I can't wait to have it again."</p><button class="btn btn-sm btn-dark mt-2 whatsapp-btn" onclick="orderWhatsApp('Sambar Special')">Order Sambar <i class="fab fa-whatsapp ms-1"></i></button></div></div>
+  </div>
+</div>
+</section>
+
+<a href="javascript:void(0)" class="whatsapp-float" onclick="sendWhatsApp()"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// === WHATSAPP REDIRECT LOGIC ===
+const WHATSAPP_NUMBER = "917207054141";
+
+function sendWhatsApp(){
+  const msg = "Hello Gundamma Gari Vantillu,\nI would like to see today's menu and availability.\nPlease share.";
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+function orderWhatsApp(item){
+  const msg = `Hello Gundamma Gari Vantillu,\nI want to order: *${item}*\n\nPlease confirm availability and price.`;
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+}
+</script>
+
+<footer class="py-4 text-center text-white" style="background:var(--primary)" id="contact">
+<p><i class="fab fa-whatsapp"></i> WhatsApp: +91 72070 54141 | <i class="fa fa-envelope"></i> gundammagarivantillu@gmail.com</p>
+<small>© 2026 Gundamma Gari Vantillu - Made with love</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const foods=[
+{id:1,name:"Andhra Style Biryani 1KG",price:450,img:"https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500",cat:"Biryani"},
+{id:2,name:"Gongura Chicken Curry",price:350,img:"https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500",cat:"Non-Veg"},
+{id:3,name:"Punugulu + Coconut Chutney",price:150,img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2024/05/goli-baje-mangalore-bajji-recipe.jpg",cat:"Snack"},
+{id:4,name:"Parota + Royyalu curry",price:250,img:"https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500",cat:"Combo"},
+{id:5,name:"Royyala Iguru",price:400,img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2014/01/royyala-iguru-recipe-prawns-curry.jpg",cat:"Non-Veg"},
+{id:6,name:"Samosa",price:300,img:"https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500",cat:"snacks"},
+];
+let cart=[]; 
+let allOrders = JSON.parse(localStorage.getItem('gundamma_orders')||'[]');
+
+function renderMenu(){
+ let html='';
+ foods.forEach(f=>{
+ html+=`<div class="col-md-4"><div class="card menu-card"><img src="${f.img}" height="220" style="object-fit:cover"><div class="card-body"><span class="badge bg-warning text-dark">${f.cat}</span><h5 class="mt-2">${f.name}</h5><div class="d-flex justify-content-between align-items-center"><span class="price">₹${f.price}</span><button class="btn btn-sm text-white" style="background:var(--primary); border-radius:20px;" onclick="addToCart(${f.id})">Add to Cart <i class="fa fa-plus ms-1"></i></button></div></div></div></div>`;
+ });
+ document.getElementById('menuContainer').innerHTML=html;
+}
+function addToCart(id){
+ let item=foods.find(f=>f.id===id);
+ let exist=cart.find(c=>c.id===id);
+ if(exist) exist.qty++; else cart.push({...item,qty:1});
+ updateCart();
+}
+function updateCart(){
+ document.getElementById('cartCount').innerText=cart.reduce((a,b)=>a+b.qty,0);
+ let total=0, html='';
+ if(cart.length==0) html='<p class="text-center">Cart empty - konni vantalu add cheyandi!</p>';
+ cart.forEach(c=>{
+ total+=c.price*c.qty;
+ html+=`<div class="d-flex justify-content-between mb-2"><span>${c.name} x ${c.qty}</span><span>₹${c.price*c.qty} <button class="btn btn-sm btn-danger ms-2" onclick="removeCart(${c.id})">x</button></span></div>`;
+ });
+ document.getElementById('cartItems').innerHTML=html;
+ document.getElementById('cartTotal').innerText=total;
+ document.getElementById('orderCountDisplay').innerText=allOrders.length;
+ document.getElementById('totalOrders').innerText=allOrders.length;
+ document.getElementById('listCount').innerText=allOrders.length;
+}
+function removeCart(id){ cart=cart.filter(c=>c.id!==id); updateCart(); }
+
+document.getElementById('orderForm').addEventListener('submit', function(e){
+ e.preventDefault();
+ let name=document.getElementById('cName').value;
+ let phone=document.getElementById('cPhone').value;
+ let email=document.getElementById('cEmail').value;
+ let address=document.getElementById('cAddress').value;
+ let items=cart.map(c=>`${c.name} x ${c.qty} = ₹${c.price*c.qty}`).join('%0A');
+ let total=document.getElementById('cartTotal').innerText;
+ let msg=`*New Order - Gundamma Gari Vantillu*%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email}%0AAddress: ${address}%0A%0A*Items:*%0A${items}%0A%0A*Total: ₹${total}*`;
+ 
+ // Save order
+ allOrders.push({name,phone,email,address,items:cart,total, date:new Date().toLocaleString()});
+ localStorage.setItem('gundamma_orders', JSON.stringify(allOrders));
+ updateCart();
+ renderOrderList();
+
+ // WhatsApp - Replace with your number
+ let waNumber="919000000000";
+ window.open(`https://wa.me/${waNumber}?text=${msg}`,'_blank');
+ // Email
+ window.location.href=`mailto:${email}?subject=Order Confirmed - Gundamma Gari Vantillu&body=${decodeURIComponent(msg).replace(/%0A/g,'\n')}`;
+ 
+ alert('Order Success! WhatsApp & Email ki vellindi. Order count: '+allOrders.length);
+ cart=[]; updateCart();
+ bootstrap.Modal.getInstance(document.getElementById('checkoutModal')).hide();
+});
+
+function renderOrderList(){
+ let body=document.getElementById('orderListBody');
+ if(allOrders.length==0) body.innerHTML='<p>No orders yet</p>';
+ else body.innerHTML=allOrders.map((o,i)=>`<div class="border rounded p-2 mb-2"><b>#${i+1} ${o.name} - ${o.phone}</b><br><small>${o.date} | Total: ₹${o.total}</small><br>${o.items.map(it=>it.name+' x '+it.qty).join(', ')}</div>`).join('');
+}
+renderMenu(); updateCart(); renderOrderList();
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+const foods=[
+{id:1,name:"Andhra Style Biryani 1KG",price:450,img:"https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500",cat:"Biryani"},
+{id:2,name:"Gongura Chicken Curry",price:350,img:"https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500",cat:"Non-Veg"},
+{id:3,name:"Punugulu + Coconut Chutney",price:150,img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2024/05/goli-baje-mangalore-bajji-recipe.jpg",cat:"Snack"},
+{id:4,name:"Parota + Royyalu curry",price:250,img:"https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500",cat:"Combo"},
+{id:5,name:"Royyala Iguru",price:400,img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2014/01/royyala-iguru-recipe-prawns-curry.jpg",cat:"Non-Veg"},
+{id:6,name:"Samosa",price:300,img:"https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500",cat:"snacks"},
+];
+let cart=[]; 
+let allOrders = JSON.parse(localStorage.getItem('gundamma_orders')||'[]');
+
+function renderMenu(){
+ let html='';
+ foods.forEach(f=>{
+ html+=`<div class="col-md-4"><div class="card menu-card"><img src="${f.img}" height="220" style="object-fit:cover"><div class="card-body"><span class="badge bg-warning text-dark">${f.cat}</span><h5 class="mt-2">${f.name}</h5><div class="d-flex justify-content-between align-items-center"><span class="price">₹${f.price}</span><button class="btn btn-sm text-white" style="background:var(--primary); border-radius:20px;" onclick="addToCart(${f.id})">Add to Cart <i class="fa fa-plus ms-1"></i></button></div></div></div></div>`;
+ });
+ document.getElementById('menuContainer').innerHTML=html;
+}
+function addToCart(id){
+ let item=foods.find(f=>f.id===id);
+ let exist=cart.find(c=>c.id===id);
+ if(exist) exist.qty++; else cart.push({...item,qty:1});
+ updateCart();
+}
+function updateCart(){
+ document.getElementById('cartCount').innerText=cart.reduce((a,b)=>a+b.qty,0);
+ let total=0, html='';
+ if(cart.length==0) html='<p class="text-center">Cart empty - konni vantalu add cheyandi!</p>';
+ cart.forEach(c=>{
+ total+=c.price*c.qty;
+ html+=`<div class="d-flex justify-content-between mb-2"><span>${c.name} x ${c.qty}</span><span>₹${c.price*c.qty} <button class="btn btn-sm btn-danger ms-2" onclick="removeCart(${c.id})">x</button></span></div>`;
+ });
+ document.getElementById('cartItems').innerHTML=html;
+ document.getElementById('cartTotal').innerText=total;
+ document.getElementById('orderCountDisplay').innerText=allOrders.length;
+ document.getElementById('totalOrders').innerText=allOrders.length;
+ document.getElementById('listCount').innerText=allOrders.length;
+}
+function removeCart(id){ cart=cart.filter(c=>c.id!==id); updateCart(); }
+
+document.getElementById('orderForm').addEventListener('submit', function(e){
+ e.preventDefault();
+ let name=document.getElementById('cName').value;
+ let phone=document.getElementById('cPhone').value;
+ let email=document.getElementById('cEmail').value;
+ let address=document.getElementById('cAddress').value;
+ let items=cart.map(c=>`${c.name} x ${c.qty} = ₹${c.price*c.qty}`).join('%0A');
+ let total=document.getElementById('cartTotal').innerText;
+ let msg=`*New Order - Gundamma Gari Vantillu*%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email}%0AAddress: ${address}%0A%0A*Items:*%0A${items}%0A%0A*Total: ₹${total}*`;
+ 
+ // Save order
+ allOrders.push({name,phone,email,address,items:cart,total, date:new Date().toLocaleString()});
+ localStorage.setItem('gundamma_orders', JSON.stringify(allOrders));
+ updateCart();
+ renderOrderList();
+
+ // WhatsApp - Replace with your number
+ let waNumber="+91 72070 54141";
+ window.open(`https://wa.me/${waNumber}?text=${msg}`,'_blank');
+ // Email
+ window.location.href=`mailto:${email}?subject=Order Confirmed - Gundamma Gari Vantillu&body=${decodeURIComponent(msg).replace(/%0A/g,'\n')}`;
+ 
+ alert('Order Success! WhatsApp & Email ki vellindi. Order count: '+allOrders.length);
+ cart=[]; updateCart();
+ bootstrap.Modal.getInstance(document.getElementById('checkoutModal')).hide();
+});
+
+function renderOrderList(){
+ let body=document.getElementById('orderListBody');
+ if(allOrders.length==0) body.innerHTML='<p>No orders yet</p>';
+ else body.innerHTML=allOrders.map((o,i)=>`<div class="border rounded p-2 mb-2"><b>#${i+1} ${o.name} - ${o.phone}</b><br><small>${o.date} | Total: ₹${o.total}</small><br>${o.items.map(it=>it.name+' x '+it.qty).join(', ')}</div>`).join('');
+}
+renderMenu(); updateCart(); renderOrderList();
+</script>
+</body>
+</html>
